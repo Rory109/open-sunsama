@@ -8,6 +8,9 @@
  * @module @open-sunsama/types
  */
 
+// Goal tree types
+export type { Goal, Milestone, GoalWithMilestones, CreateGoalInput, UpdateGoalInput, CreateMilestoneInput, UpdateMilestoneInput } from "./goal.js";
+
 // Common/utility types
 export type {
   Brand,

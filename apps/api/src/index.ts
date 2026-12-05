@@ -30,6 +30,7 @@ import { calendarEventsRouter } from "./routes/calendar-events.js";
 import { releasesRouter } from "./routes/releases.js";
 import { taskSeriesRouter } from "./routes/task-series.js";
 import { ideasRouter } from "./routes/ideas.js";
+import { goalsRouter, milestonesRouter } from "./routes/goals.js";
 import { ideaSubtasksRouter } from "./routes/idea-subtasks.js";
 import { integrationsRouter } from "./routes/integrations.js";
 import { webhooksRouter } from "./routes/webhooks.js";
@@ -197,6 +198,8 @@ app.route("/calendar-events", calendarEventsRouter);
 app.route("/releases", releasesRouter);
 app.route("/task-series", taskSeriesRouter);
 app.route("/ideas", ideasRouter);
+app.route("/goals", goalsRouter);
+app.route("/milestones", milestonesRouter);
 app.route("/ideas", ideaSubtasksRouter); // /ideas/:ideaId/subtasks
 app.route("/integrations", integrationsRouter);
 // Public — no auth (provider webhooks). Identity verified by per-

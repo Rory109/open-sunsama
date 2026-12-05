@@ -1,5 +1,13 @@
 # Project status
 
+## GentleFlow — 5 December 2026
+
+[#2](https://github.com/Rory109/open-sunsama/issues/2): goal and milestone creation/editing, an expandable plan tree at `/app/plan`, JWT ownership checks, and additive database migration implemented in [PR #10](https://github.com/Rory109/open-sunsama/pull/10).
+
+Local typecheck, lint, unit tests, and application builds pass. [CI](https://github.com/Rory109/open-sunsama/actions/runs/47505047347) passes both Checks and End-to-end against a fresh PostgreSQL database. All five goal scenarios pass: persistence, ownership, browser reload, failed-save retry, and the mobile entry point with timezone-independent dates. The full browser suite and all 171 MCP OAuth checks pass. Actions is enabled with its previous permissions unchanged. See PR #10 for merge status. No fork production deployment has been verified; existing upstream production services are outside this fork's validation environment.
+
+## Existing SEO/AEO work
+
 Current phase: improve SEO and answer-engine readiness. Updated 4 November 2026.
 
 | Work | Tier | State | Date | Spec |

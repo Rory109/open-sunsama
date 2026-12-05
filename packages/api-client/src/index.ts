@@ -75,6 +75,10 @@ export { createApiKeysApi, type ApiKeysApi };
 import { createNotificationsApi, type NotificationsApi } from "./notifications.js";
 export { createNotificationsApi, type NotificationsApi };
 
+// Goals API
+import { createGoalsApi, type GoalsApi } from "./goals.js";
+export { createGoalsApi, type GoalsApi };
+
 // Ideas API
 import {
   createIdeasApi,
@@ -198,6 +202,8 @@ export function createApi(config: ApiClientConfig) {
     notifications: createNotificationsApi(client),
     /** Ideas API methods (boards / columns / idea cards) */
     ideas: createIdeasApi(client),
+    /** Goals and milestones in the plan tree */
+    goals: createGoalsApi(client),
     /**
      * Update the authentication token
      */

@@ -4,6 +4,7 @@ import {
   LayoutGrid,
   List,
   Lightbulb,
+  Target,
   Search,
   Settings,
   LogOut,
@@ -89,6 +90,9 @@ export function Header({ className }: HeaderProps) {
 
         {/* Navigation - Hidden on mobile (using bottom nav instead) */}
         <nav className="hidden lg:flex items-center gap-0.5">
+          <NavLink href="/app/plan" icon={<Target className="h-3.5 w-3.5" />}>
+            计划
+          </NavLink>
           <NavLink href="/app/board" icon={<LayoutGrid className="h-3.5 w-3.5" />}>
             Board
           </NavLink>
@@ -263,7 +267,7 @@ export function Header({ className }: HeaderProps) {
 }
 
 interface NavLinkProps {
-  href: "/app/board" | "/app/tasks" | "/app/calendar" | "/app/ideas";
+  href: "/app/board" | "/app/tasks" | "/app/calendar" | "/app/ideas" | "/app/plan";
   icon?: React.ReactNode;
   children: React.ReactNode;
 }

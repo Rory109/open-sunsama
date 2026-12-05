@@ -2,6 +2,7 @@ import * as React from "react";
 import { Link } from "@tanstack/react-router";
 import {
   Inbox,
+  Target,
   User,
   Lock,
   Palette,
@@ -148,6 +149,12 @@ export function MobileMoreMenu({ onLogout }: MobileMoreMenuProps) {
     {
       title: "Work",
       items: [
+        {
+          id: "plan",
+          icon: Target,
+          label: "计划",
+          href: "/app/plan",
+        },
         {
           id: "search",
           icon: Search,

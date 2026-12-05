@@ -353,6 +353,12 @@ const appRoutinesRoute = createRoute({
   component: lazyRouteComponent(() => import("./routes/app/routines")),
 });
 
+const appPlanRoute = createRoute({
+  getParentRoute: () => appRoute,
+  path: "/plan",
+  component: lazyRouteComponent(() => import("./routes/app/plan")),
+});
+
 const appIdeasRoute = createRoute({
   getParentRoute: () => appRoute,
   path: "/ideas",
@@ -408,6 +414,7 @@ const routeTree = rootRoute.addChildren([
     appMoreRoute,
     appRoutinesRoute,
     appIdeasRoute,
+    appPlanRoute,
   ]),
 ]);
 
