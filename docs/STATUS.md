@@ -1,5 +1,13 @@
 # Project status
 
+## GentleFlow — 5 December 2026
+
+[#2](https://github.com/Rory109/open-sunsama/issues/2): goal and milestone creation/editing, an expandable plan tree at `/app/plan`, JWT ownership checks, and additive database migration implemented in [draft PR #10](https://github.com/Rory109/open-sunsama/pull/10).
+
+Local typecheck, lint, unit tests, and application builds pass. Real-database persistence, ownership, browser reload, and failed-save retry scenarios are specified in `e2e/goals.spec.ts`. End-to-end execution is pending a development database or enabled fork CI; the local attempt stops at API connection refusal. Not merged or deployed; issue remains open. Existing upstream production services are outside this fork's validation environment.
+
+## Existing SEO/AEO work
+
 Current phase: improve SEO and answer-engine readiness. Updated 4 November 2026.
 
 | Work | Tier | State | Date | Spec |

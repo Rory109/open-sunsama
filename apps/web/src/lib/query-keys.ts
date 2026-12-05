@@ -18,6 +18,10 @@
 
 import type { TaskFilterInput, TimeBlockFilterInput } from "@open-sunsama/types";
 
+export const goalKeys = {
+  all: ["goals"] as const,
+};
+
 export const taskKeys = {
   all: ["tasks"] as const,
   // Every cache under `lists()` must hold a plain `Task[]`: task mutations

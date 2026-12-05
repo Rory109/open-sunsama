@@ -1,4 +1,5 @@
 // Schema exports
+export { goals, milestones } from "./goals";
 export { passkeys, passkeyChallenges } from "./passkeys";
 export {
   users,
